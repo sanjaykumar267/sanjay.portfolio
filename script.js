@@ -1,0 +1,8 @@
+const form = document.querySelector('.contact-form');
+if (form) {
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    alert('Thank you! Your message is ready to send.');
+    form.reset();
+  });
+}
